@@ -1,0 +1,25 @@
+{
+  "nodeCount": 11,
+  "electionTimeoutMin": 100,
+  "electionTimeoutMax": 200,
+  "heartbeatInterval": 150,
+  "totalLogEntries": 1020,
+  "enablePersistence": true,
+  "storagePath": "./data",
+  "logFile": "./logs/raft.log",
+  "rpcTimeout": 2000,
+  "maxRetries": 3,
+  "nodeAddresses": {
+    "0": "localhost:9000",
+    "1": "localhost:9001",
+    "2": "localhost:9002",
+    "3": "localhost:9003",
+    "4": "localhost:9004",
+    "5": "localhost:9005",
+    "6": "localhost:9006",
+    "7": "localhost:9007",
+    "8": "localhost:9008",
+    "9": "localhost:9009",
+    "10": "localhost:9010"
+  }
+}
